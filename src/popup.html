@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GitHub to zread.ai</title>
+    <link rel="stylesheet" href="./popup.css">
+  </head>
+  <body>
+    <main class="panel">
+      <header>
+        <h1>GitHub to zread.ai</h1>
+        <p>Open repository pages on zread.ai.</p>
+      </header>
+
+      <label class="switch-row">
+        <span>
+          <strong>Auto redirect</strong>
+          <small>Redirect GitHub repository roots automatically.</small>
+        </span>
+        <input id="autoRedirect" type="checkbox" role="switch">
+      </label>
+
+      <div class="shortcut">
+        <span>Shortcut</span>
+        <kbd>Alt</kbd><kbd>Shift</kbd><kbd>Z</kbd>
+      </div>
+    </main>
+
+    <script src="./popup.js" type="module"></script>
+  </body>
+</html>
