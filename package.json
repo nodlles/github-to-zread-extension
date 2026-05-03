@@ -7,6 +7,7 @@
   "scripts": {
     "icons": "node scripts/generate-icons.mjs",
     "package": "node scripts/package-release.mjs",
+    "screenshots": "node scripts/render-store-screenshots.mjs",
     "test": "node --test",
     "smoke:chrome": "node scripts/chrome-smoke.mjs"
   }
